@@ -1,0 +1,58 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #f4f4f4;
+}
+.microsoft-logo{
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    grid-template-rows: repeat(2, 100px);
+    gap: 15px;
+}
+.square{
+    width: 100px;
+    height: 100px;
+}
+.red { 
+    background: #f35325;
+ width: 100px;
+    height: 100px;
+    float: left;
+    margin-bottom: 15px;
+    margin-right: 15px;
+}
+.green {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    margin-bottom: 15px;
+
+    
+
+    background: #81BC06;}
+.blue {
+    width: 100px;
+    height: 100px;
+    float: left;
+    margin-right: 15px;
+
+    background: #05A6F0;}
+.yellow {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    
+    background: #FFBA08;}
+.h1{
+    background: #04ec8c;
+    width: 50px;
+    font-size: 40%;
+    box-sizing: content-box;
+    color: aliceblue;
+    border: #05A6F0;
+    
+
+}
